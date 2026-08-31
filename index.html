@@ -29,7 +29,7 @@
 
     <!-- Hero Section -->
     <section id="hero" class="section reveal hero-container">
-        <div class="hero-content">
+        <div class="hero-content efek-kaca">
             <h3 class="subtitle">HELLO, WORLD! I AM</h3>
             <h1 class="title">Nazif <span class="highlight">Kadafi</span></h1>
             <p class="description">Siswa SMK Telkom Malang Jurusan Teknik Komputer dan Jaringan (TKJ). Calon Network Engineer & Network Administrator masa depan.</p>
@@ -54,6 +54,12 @@
                 <p class="output">> 64 bytes from 8.8.8.8: icmp_seq=2 ttl=117 time=3.8 ms</p>
                 <p><span class="prompt">nazif@cisco#</span> <span class="blinking-cursor">_</span></p>
             </div>
+            <div id="network-radar" class="terminal-radar">
+                    <span class="radar-line">> SYSTEM STATUS: <span class="status-online">SECURE</span></span>
+                    <span class="radar-line">> NETWORK TRAFFIC: <span id="network-val">MONITORING</span></span>
+                    <span class="radar-line">> SERVER PING: <span id="ping-val">12</span>ms</span>
+                    <span class="radar-line">> FIREWALL: <span class="status-online">ACTIVE</span></span>
+                </div>
         </div>
     </section>
 
@@ -87,7 +93,7 @@
                 <img src="profile.jpg" alt="Muhammad Nazif Kadafi Amianto" class="profile-img">
                 <div class="profile-frame-glow"></div>
             </div>
-           <div class="about-content">
+           <div class="about-content efek-kaca">
     <p>Saya adalah siswa kelas 12 SMK Telkom Malang jurusan Teknik Komputer dan Jaringan (TKJ) yang memiliki minat besar di bidang networking dan network administration. Saya memiliki pengalaman praktik dalam instalasi, konfigurasi, dan troubleshooting jaringan menggunakan MikroTik, Cisco Packet Tracer, Windows Server, dan Linux (CentOS).</p>
     <p>Saya terbiasa mengerjakan konfigurasi VLAN, routing, DHCP, NAT, EtherChannel, SSH, DNS, Web Server, serta instalasi jaringan LAN dan fiber optic. Saya merupakan pribadi yang teliti, disiplin, mudah beradaptasi, mampu bekerja dalam tim, dan memiliki kemampuan problem-solving yang baik. Saat ini saya terus mengembangkan kemampuan di bidang jaringan dan administrasi sistem untuk mendapatkan pengalaman profesional di bidang IT.</p>
        SSH, DNS, Web Server, serta instalasi jaringan LAN dan fiber optic. Saya merupakan pribadi yang teliti, disiplin, mudah beradaptasi, mampu bekerja dalam tim, dan memiliki kemampuan problem-solving yang baik. Saat ini saya terus mengembangkan kemampuan di bidang jaringan dan administrasi sistem untuk mendapatkan pengalaman profesional di bidang IT.</p>
@@ -113,7 +119,6 @@
             <div class="skill-card">Linux (CentOS)</div>
             <div class="skill-card">Troubleshooting</div>
             <div class="skill-card">RJ-45 & Fiber Optic</div>
-            <div class="skill-card">HTML, CSS, JS</div>
         </div>
 
         <!-- Soft Skills -->
@@ -250,5 +255,14 @@
         <img class="modal-content" id="modalImg">
         <div id="modalCaption"></div>
     </div>
+  <!-- === EASTER EGG: BAT-SIGNAL OVERLAY === -->
+<div id="bat-overlay" class="bat-hidden">
+    <div class="bat-content">
+        <!-- Menggunakan gambar file asli -->
+        <img src="bat-logo.png" alt="Bat Signal" class="bat-logo">
+        <span class="bat-text">...The servers are safe tonight.</span>
+    </div>
+</div>
+</div>
 </body>
 </html>

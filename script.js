@@ -96,3 +96,58 @@ function openLightbox(element) {
 function closeLightbox() {
     document.getElementById("certModal").style.display = "none";
 }
+// === JAVASCRIPT UNTUK BAT-SIGNAL EASTER EGG ===
+document.addEventListener("DOMContentLoaded", function() {
+    // 1. Targetkan tulisan logo "PORTFOLIO" di navbar
+    const triggerElement = document.querySelector(".logo"); 
+    
+    // 2. Tentukan elemen overlay Bat-Signal
+    const batOverlay = document.getElementById("bat-overlay");
+
+    if (triggerElement && batOverlay) {
+        triggerElement.addEventListener("click", function(event) {
+            event.preventDefault(); 
+            
+            // Munculkan sinyal
+            batOverlay.classList.add("bat-active");
+
+            // Hilangkan setelah 3.5 detik
+            setTimeout(function() {
+                batOverlay.classList.remove("bat-active");
+            }, 3500); 
+        });
+    }
+});
+// === JAVASCRIPT UNTUK SIMULASI NETWORK RADAR (DATANYA BERUBAH-UBAH) ===
+document.addEventListener("DOMContentLoaded", function() {
+    // 1. Tentukan elemen yang akan diubah datanya
+    const pingValElement = document.getElementById("ping-val");
+    const networkValElement = document.getElementById("network-val");
+
+    // Data simulasi
+    const networkStates = ["ANALYZING TRAFFIC", "PACKET ROUTING", "SECURE DATA FLOW", "FIREWALL MONITORING"];
+
+    // Fungsi untuk memperbarui Ping (mengubah angka pign secara acak sedikit)
+    function updatePing() {
+        if (pingValElement) {
+            // Menghasilkan angka ping acak antara 5ms - 19ms agar terlihat realistis (stabel)
+            const randomPing = Math.floor(Math.random() * (20 - 5 + 1)) + 5;
+            pingValElement.innerText = randomPing;
+        }
+    }
+
+    // Fungsi untuk memperbarui status aktivitas Jaringan
+    function updateNetworkState() {
+        if (networkValElement) {
+            // Memilih satu status acak dari array
+            const randomIndex = Math.floor(Math.random() * networkStates.length);
+            networkValElement.innerText = networkStates[randomIndex];
+        }
+    }
+
+    // 2. Jalankan fungsi secara berkala (SetInterval)
+    // Update Ping setiap 2 detik
+    setInterval(updatePing, 2000);
+    // Update Status Jaringan setiap 4 detik
+    setInterval(updateNetworkState, 4000);
+});
